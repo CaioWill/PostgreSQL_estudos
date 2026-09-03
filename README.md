@@ -20,7 +20,7 @@ Repositório com exercícios e anotações do estudo de PostgreSQL integrado com
 ## Próximos passos
 
 Curso de FastAPI com Dunossauro:
-https://youtube.com/playlist?list=PLOQgLBuj2-3KT9ZWvPmaGFQ0KjIez0403&si=NmX53WAIbJh5-i51
+https://youtube.com/playlist?list=PLOQgLBuj2-3KT9ZWvPmaGFQ0KjIez0403
 
 <br>
 
