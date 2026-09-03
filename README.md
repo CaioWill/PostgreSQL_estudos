@@ -11,6 +11,7 @@ Repositório com exercícios e anotações do estudo de PostgreSQL integrado com
 - **Consultas (DQL)**: SELECT, WHERE, ORDER BY, agregações com GROUP BY e HAVING
 - **Joins**: INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN
 - **Subqueries**: consultas aninhadas
+- **Functions e Triggers**: Funções e Triggers
 - **Relacionamentos entre tabelas**: modelagem 1:N, N:N, chaves estrangeiras
 - **Integração com Python**: conexão e execução de queries via psycopg2
 
